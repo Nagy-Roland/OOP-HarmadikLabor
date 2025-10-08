@@ -1,0 +1,23 @@
+{
+  "schoolName": "Peda",
+  "schoolNumber": 12,
+  "tanarok": [
+    {
+      "firstName": "John",
+      "lastName": "Smith",
+      "age": 40,
+      "termek": [
+        { "floor": "A", "roomNumber": 101 },
+        { "floor": "B", "roomNumber": 202 }
+      ]
+    },
+    {
+      "firstName": "Anna",
+      "lastName": "Brown",
+      "age": 35,
+      "termek": [
+        { "floor": "C", "roomNumber": 303 }
+      ]
+    }
+  ]
+}
