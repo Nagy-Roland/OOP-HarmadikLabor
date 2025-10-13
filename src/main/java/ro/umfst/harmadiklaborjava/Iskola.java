@@ -32,4 +32,6 @@ public ArrayList<Tanar> getTanarok(){
     return tanarok;
 }
 
+
+
 }
