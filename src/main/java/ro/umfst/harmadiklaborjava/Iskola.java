@@ -8,6 +8,8 @@ public class Iskola {
     private int schoolNumber;
     private ArrayList<Tanar> tanarok = new ArrayList<>();  
 
+    public Iskola(){}
+    
     public Iskola(String schoolName,int schoolNumber,ArrayList<Tanar> tanarok){
         this.schoolName = schoolName;
         this.schoolNumber = schoolNumber;

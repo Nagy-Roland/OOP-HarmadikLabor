@@ -1,23 +1,30 @@
 
 package ro.umfst.harmadiklaborjava;
 
-public class Orarend extends Terem{
+public class Orarend {
     
-    boolean greenWeek;
-    boolean specialOccasion;
+    private String teacher;
+    private String material;
+    private int studentGroup;
     
-    public Orarend(String floor,int roomNumber,boolean greenWeek,boolean specialOccasion){
-        super(floor,roomNumber);
-        this.greenWeek = greenWeek;
-        this.specialOccasion = specialOccasion;
+    public Orarend(){}
+    
+    public Orarend(String floor,int roomNumber,String teacher,String material,int studentGroup){
+       
+        this.teacher = teacher;
+        this.material = material;
+        this.studentGroup = studentGroup;
 }
 
-public boolean isGreenWeek() {
-        return greenWeek;
+public String getTeacher() {
+        return teacher;
 }
 
-public boolean isSpecialOccasion() {
-        return specialOccasion;
+public String getMaterial() {
+        return material;
 }
-    
+ 
+public int getStudentGroup() {
+        return studentGroup;
+}
 }

@@ -9,6 +9,8 @@ public class Tanar {
     private int age;
     private ArrayList<Terem> termek = new ArrayList<>();
 
+    public Tanar(){}
+    
     public Tanar(String firstName,String lastName,int age,ArrayList<Terem>termek){
         
         this.firstName = firstName;
