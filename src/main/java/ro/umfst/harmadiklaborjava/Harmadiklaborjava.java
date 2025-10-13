@@ -33,9 +33,7 @@ public class Harmadiklaborjava {
 
                     
                     
-                        for (Orarend o : terem.getOrarend()) {
-                            System.out.println("      Schedule: " + o.getMaterial() + ", Group: " + o.getStudentGroup());
-                        }
+                        
                     
                 }
             }
