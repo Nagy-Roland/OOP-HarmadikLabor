@@ -18,6 +18,75 @@
       "termek": [
         { "floor": "C", "roomNumber": 303 }
       ]
+    },
+    {
+      "firstName": "David",
+      "lastName": "Wilson",
+      "age": 42,
+      "termek": [
+        { "floor": "A", "roomNumber": 104 },
+        { "floor": "C", "roomNumber": 309 }
+      ]
+    },
+    {
+      "firstName": "Emily",
+      "lastName": "Davis",
+      "age": 29,
+      "termek": [
+        { "floor": "B", "roomNumber": 210 }
+      ]
+    },
+    {
+      "firstName": "Michael",
+      "lastName": "Taylor",
+      "age": 47,
+      "termek": [
+        { "floor": "C", "roomNumber": 315 },
+        { "floor": "D", "roomNumber": 401 }
+      ]
+    },
+    {
+      "firstName": "Sophia",
+      "lastName": "Anderson",
+      "age": 33,
+      "termek": [
+        { "floor": "A", "roomNumber": 107 }
+      ]
+    },
+    {
+      "firstName": "James",
+      "lastName": "Martinez",
+      "age": 38,
+      "termek": [
+        { "floor": "B", "roomNumber": 208 },
+        { "floor": "C", "roomNumber": 310 }
+      ]
+    },
+    {
+      "firstName": "Olivia",
+      "lastName": "Thomas",
+      "age": 31,
+      "termek": [
+        { "floor": "D", "roomNumber": 405 }
+      ]
+    },
+    {
+      "firstName": "Liam",
+      "lastName": "Harris",
+      "age": 44,
+      "termek": [
+        { "floor": "A", "roomNumber": 102 },
+        { "floor": "B", "roomNumber": 206 }
+      ]
+    },
+    {
+      "firstName": "Isabella",
+      "lastName": "Clark",
+      "age": 37,
+      "termek": [
+        { "floor": "C", "roomNumber": 312 },
+        { "floor": "D", "roomNumber": 407 }
+      ]
     }
   ]
 }
